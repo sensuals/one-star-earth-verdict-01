@@ -2,18 +2,18 @@
 
 The review is filed by a disappointed alien tourist. It
 reads a human amenity the way a traveller reads a hotel
-service: the treasures sit behind glass, so the tour
-becomes other tourists' reflections, and the verdict
+service: the Do Not Disturb sign promises privacy, the
+housekeeping knock at 07:03 tests it, and the verdict
 closes the review the way a review site would publish it.
 """
 
 import os
 
 ENTRY = (
-    "Earth keeps its treasures behind glass, so the "
-    "tour is mostly other tourists' reflections. "
-    "One star: I crossed four light-years to study "
-    "fingerprints."
+    "I hung the Do Not Disturb sign, and housekeeping "
+    "knocked at 07:03 to ask if it meant now, my "
+    "tentacles clutching the towel. One star; privacy "
+    "here is a sign the staff read aloud."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 250
