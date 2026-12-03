@@ -1,17 +1,19 @@
 """Write the one-star Earth review to entry.txt.
 
 The review is filed by a disappointed alien tourist. It
-reads a human custom the way a traveller reads a hotel
-service: one specific grievance, delivered deadpan, then
-the verdict a review site would publish.
+reads a human amenity the way a traveller reads a hotel
+service: the treasures sit behind glass, so the tour
+becomes other tourists' reflections, and the verdict
+closes the review the way a review site would publish it.
 """
 
 import os
 
 ENTRY = (
-    "Locals celebrate surviving one orbit by setting "
-    "fire to food and singing at it. One star: the "
-    "fire alarm attended and said nothing."
+    "Earth keeps its treasures behind glass, so the "
+    "tour is mostly other tourists' reflections. "
+    "One star: I crossed four light-years to study "
+    "fingerprints."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 250
