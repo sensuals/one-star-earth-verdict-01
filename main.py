@@ -2,18 +2,18 @@
 
 The review is filed by a disappointed alien tourist. It
 reads a human amenity the way a traveller reads a hotel
-service: the Do Not Disturb sign promises privacy, the
-housekeeping knock at 07:03 tests it, and the verdict
-closes the review the way a review site would publish it.
+service: the bidet fires first, the desk renames the
+ambush hygiene, and the verdict closes the review the
+way a review site would publish it.
 """
 
 import os
 
 ENTRY = (
-    "I hung the Do Not Disturb sign, and housekeeping "
-    "knocked at 07:03 to ask if it meant now, my "
-    "tentacles clutching the towel. One star; privacy "
-    "here is a sign the staff read aloud."
+    "At 07:12 the bidet fired a warm jet at my "
+    "tail-sensor, and the desk called the ambush "
+    "enthusiastic hygiene. One star; this bathroom "
+    "attacks first and explains later."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 250
